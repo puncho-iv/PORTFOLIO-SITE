@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
 import { TypeAnimation } from "react-type-animation";
 import "./Hero.css"
+import resume from "../../assets/EBENEZER OMANI CLOTTEY CV-1.pdf"
 
 import laptop from "../../assets/laptop.png";
 
@@ -97,7 +98,7 @@ and PostgreSQL.
 
 
 <a
-href="/resume.pdf"
+href={resume}
 download
 className="btn primary"
 >
